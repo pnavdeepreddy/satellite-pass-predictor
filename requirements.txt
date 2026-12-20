@@ -1,0 +1,5 @@
+# Python libraries for the Satellite Pass Predictor
+# Install them all with: pip install -r requirements.txt
+
+skyfield   # turns orbital data (TLEs) into satellite positions and passes
+requests   # downloads the latest TLE from Space-Track
