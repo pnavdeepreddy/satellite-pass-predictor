@@ -1,5 +1,5 @@
 # satellite-pass-predictor
-Predicts certain satellites' passes over Hyderabad, India using Skyfield and Space-Track TLE data.<img width="1196" height="800" alt="map_predictions" src="https://github.com/user-attachments/assets/037a53b5-eec2-49f7-81e7-b81d06d8a70c" />
+Predicts certain satellites' passes over Hyderabad, India using Skyfield and Space-Track TLE data.
 
 
 
