@@ -1,5 +1,6 @@
 # satellite-pass-predictor
-Predicts certain satellites' passes over Hyderabad, India using Skyfield and Space-Track TLE data<img width="936" height="684" alt="test_output" src="https://github.com/user-attachments/assets/a50c3f2b-0b6f-4d15-808b-456dc5a5e148" />
+Predicts certain satellites' passes over Hyderabad, India using Skyfield and Space-Track TLE data.<img width="1196" height="800" alt="map_predictions" src="https://github.com/user-attachments/assets/037a53b5-eec2-49f7-81e7-b81d06d8a70c" />
+<img width="1196" height="800" alt="map_predictions" src="https://github.com/user-attachments/assets/b6993107-08cb-48aa-aefb-64914f488975" />
 
 
 A Python tool that predicts when a satellite will pass over Hyderabad in the next 24 hours, with the azimuth and elevation at rise, peak and set. It uses orbital data (TLEs) from Space-Track.org and the Skyfield library.
@@ -34,7 +35,9 @@ A Python tool that predicts when a satellite will pass over Hyderabad in the nex
 ## Validation
 I compared the predicted ISS pass on 20th December 2026 with N2YO for Hyderabad.
 
-<img width="1654" height="370" alt="n2yo_predictions" src="https://github.com/user-attachments/assets/aac461a8-edbe-4d16-8e8c-3a7b672610cd" />
+<img width="1654" height="370" alt="n2yo_predictions" src="https://github.com/user-attachments/assets/aac461a8-edbe-4d16-8e8c-3a7b672610cd" /> 
+<img width="1196" height="800" alt="map_predictions" src="https://github.com/user-attachments/assets/16990429-3705-4c85-a76e-9cf6a9c2cfa7" />
+
 
 ## What I learned
 I learned how a satellite's orbit is described by a TLE and how Skyfield turns it into rise, peak and set events for a ground location. I also learned why login details must stay out of code that goes on GitHub, and that predictions are only as good as the age of the orbital data.
