@@ -1,6 +1,6 @@
 # satellite-pass-predictor
 Predicts certain satellites' passes over Hyderabad, India using Skyfield and Space-Track TLE data.<img width="1196" height="800" alt="map_predictions" src="https://github.com/user-attachments/assets/037a53b5-eec2-49f7-81e7-b81d06d8a70c" />
-<img width="1196" height="800" alt="map_predictions" src="https://github.com/user-attachments/assets/b6993107-08cb-48aa-aefb-64914f488975" />
+
 
 
 A Python tool that predicts when a satellite will pass over Hyderabad in the next 24 hours, with the azimuth and elevation at rise, peak and set. It uses orbital data (TLEs) from Space-Track.org and the Skyfield library.
